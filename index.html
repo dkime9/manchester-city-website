@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="曼彻斯特城足球俱乐部主题网页：球队简介、阵容、球队文化与比赛日赛程，课程作业演示站点。" />
+  <meta name="theme-color" content="#071426" />
+  <title>首页 · 曼彻斯特城足球俱乐部</title>
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- ===== 页头 ===== -->
+  <header class="site-header">
+    <div class="header-utility">
+      <div class="shell utility-inner">
+        <p class="utility-left"><span class="utility-dot" aria-hidden="true"></span>2026/27 赛季 · 伊蒂哈德球场</p>
+        <p class="utility-right"><span>课程作业演示</span><a href="fixtures.html">下一场比赛 →</a></p>
+      </div>
+    </div>
+    <div class="shell header-main">
+      <a class="brand" href="index.html" aria-label="曼彻斯特城足球俱乐部主题站 · 返回首页">
+        <img class="brand-crest" src="images/crest-mancity.png" alt="" width="500" height="500" />
+        <span class="brand-text">
+          <strong>MANCHESTER CITY</strong>
+          <small>曼彻斯特城足球俱乐部</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="index.html" class="is-current" aria-current="page"><span class="nav-cn">首页</span></a>
+        <a href="about.html"><span class="nav-cn">球队简介</span></a>
+        <a href="squad.html"><span class="nav-cn">阵容</span></a>
+        <a href="culture.html"><span class="nav-cn">文化</span></a>
+        <a href="fixtures.html"><span class="nav-cn">赛程</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 主视觉 ===== -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="images/hero.jpg" alt="夜色中灯火通明的足球场，草坪被泛光灯照亮，看台上坐满观众" width="2200" height="1304" fetchpriority="high" />
+      </div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker">Manchester City · Est. 1880</p>
+          <h1 class="hero-title">
+            <span class="hero-title-cn">蓝月升起的地方</span>
+            <span class="hero-title-en">Superbia in Proelio</span>
+          </h1>
+          <p class="hero-lede">2026/27 赛季曼城主题站：球队历史、23 人名单、球迷文化与赛程。</p>
+          <div class="hero-actions">
+            <a class="btn btn--solid" href="squad.html">查看一线队阵容
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn--ghost" href="about.html">了解俱乐部</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item"><span class="k">成立</span><span class="v">1880</span></div>
+            <div class="hero-meta-item"><span class="k">主场</span><span class="v">伊蒂哈德球场</span></div>
+            <div class="hero-meta-item"><span class="k">容量</span><span class="v">53,400</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 站点导览 ===== -->
+    <section class="section">
+      <div class="shell">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow">目录</p>
+            <h2 class="section-title">站点导览</h2>
+          </div>
+          <p class="section-lede">四个页面：球队简介、阵容、文化与赛程。点击任意一行进入。</p>
+        </header>
+
+        <div class="index">
+          <a class="index-row" href="about.html">
+            <span class="index-num">01</span>
+            <span class="index-main">
+              <span class="index-title">球队简介</span>
+            </span>
+            <span class="index-desc">1880 年建队至今的七个时间点，附主场与荣誉。</span>
+            <span class="index-thumb"><img src="images/seats.jpg" alt="" width="1400" height="1050" loading="lazy" /></span>
+            <span class="index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6" /></svg></span>
+          </a>
+          <a class="index-row" href="squad.html">
+            <span class="index-num">02</span>
+            <span class="index-main">
+              <span class="index-title">阵容</span>
+            </span>
+            <span class="index-desc">2026/27 一线队 23 人的号码、位置与照片。</span>
+            <span class="index-thumb"><img src="images/pitch-line.jpg" alt="" width="900" height="1350" loading="lazy" /></span>
+            <span class="index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6" /></svg></span>
+          </a>
+          <a class="index-row" href="culture.html">
+            <span class="index-num">03</span>
+            <span class="index-main">
+              <span class="index-title">球队文化</span>
+            </span>
+            <span class="index-desc">队歌、队徽元素、看台习惯与比赛日路线。</span>
+            <span class="index-thumb"><img src="images/culture-crowd.jpg" alt="" width="1296" height="729" loading="lazy" /></span>
+            <span class="index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6" /></svg></span>
+          </a>
+          <a class="index-row" href="fixtures.html">
+            <span class="index-num">04</span>
+            <span class="index-main">
+              <span class="index-title">赛程与比赛日</span>
+            </span>
+            <span class="index-desc">下一场客战阿森纳，以及 12 月的六场比赛。</span>
+            <span class="index-thumb"><img src="images/stadium.jpg" alt="" width="1800" height="1202" loading="lazy" /></span>
+            <span class="index-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h15M13 6l6 6-6 6" /></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 下一场比赛 ===== -->
+    <section class="match" aria-labelledby="next-match-title">
+      <div class="shell match-inner">
+        <div class="match-info">
+          <p class="eyebrow" id="next-match-title">下一场比赛</p>
+          <p class="match-comp">英格兰超级联赛 · 第 12 轮</p>
+          <p class="match-date">11 月 29 日 · 周日 <span>16:30 开球</span></p>
+          <p class="match-venue">酋长球场 · 伦敦</p>
+          <a class="btn btn--ghost" href="fixtures.html">查看完整赛程
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+        <div class="teams">
+          <div class="team">
+            <span class="crest"><img src="images/crest-arsenal.png" alt="" width="500" height="500" /></span>
+            <span class="team-name">阿森纳</span>
+            <span class="team-role">Home · 主队</span>
+          </div>
+          <span class="vs" aria-hidden="true">VS</span>
+          <div class="team">
+            <span class="crest crest--alt"><img src="images/crest-mancity.png" alt="" width="500" height="500" /></span>
+            <span class="team-name">曼彻斯特城</span>
+            <span class="team-role">Away · 客队</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 俱乐部数字 ===== -->
+    <section class="stats" aria-label="俱乐部关键数据">
+      <div class="shell stats-grid">
+        <div class="stat"><span class="stat-num">1880</span><span class="stat-label">建队年份</span></div>
+        <div class="stat"><span class="stat-num">53,400</span><span class="stat-label">主场容量</span></div>
+        <div class="stat"><span class="stat-num">10</span><span class="stat-label">顶级联赛冠军</span></div>
+        <div class="stat"><span class="stat-num">1</span><span class="stat-label">欧洲冠军联赛</span></div>
+      </div>
+      <div class="shell">
+        <p class="stats-note">冠军数为截至 2024 年的统计。</p>
+      </div>
+    </section>
+
+    <!-- ===== 尾屏 ===== -->
+    <section class="cta">
+      <img class="cta-bg" src="images/culture-crowd.jpg" alt="" width="1296" height="729" loading="lazy" />
+      <div class="shell">
+        <div class="cta-inner">
+          <p class="eyebrow">比赛日</p>
+          <h2>球迷文化</h2>
+          <p>队歌《Blue Moon》、队徽上的四个元素，以及看台和比赛日的习惯。</p>
+          <a class="btn btn--solid" href="about.html">了解球迷文化
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-crest" src="images/crest-mancity.png" alt="" width="500" height="500" />
+            <span class="brand-text">
+              <strong>MANCHESTER CITY</strong>
+              <small>曼彻斯特城足球俱乐部</small>
+            </span>
+          </a>
+          <p class="footer-tagline">曼城 2026/27 赛季主题网页。HTML + CSS 课程作业。</p>
+        </div>
+        <nav class="footer-col" aria-label="页脚导航">
+          <h3>站点导航</h3>
+          <a href="index.html">首页</a>
+          <a href="about.html">球队简介</a>
+          <a href="squad.html">阵容</a>
+          <a href="culture.html">文化</a>
+          <a href="fixtures.html">赛程</a>
+        </nav>
+        <div class="footer-col">
+          <h3>俱乐部档案</h3>
+          <p>成立：1880 年</p>
+          <p>主场：伊蒂哈德球场</p>
+          <p>队色：天空蓝 · 白</p>
+        </div>
+        <div class="footer-col">
+          <h3>说明</h3>
+          <p>本站为《新生实践课》网页设计作业，非官方站点，与 Manchester City FC 无隶属关系。</p>
+          <p>球员照片：Premier League 官方定妆照；队徽：俱乐部官方；现场图片：Getty Images via ESPN、Pexels。</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Manchester City 主题网页 · 课程作业</p>
+        <p>2026 年 11 月 · 新生实践课作业</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
